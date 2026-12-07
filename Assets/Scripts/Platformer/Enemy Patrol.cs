@@ -25,7 +25,7 @@ public class EnemyPatrol : MonoBehaviour
         if (currentPoint == pointRight) rb.linearVelocity = new Vector2(speed, rb.linearVelocity.y);
         else rb.linearVelocity = new Vector2(-speed, rb.linearVelocity.y);
 
-        if (Vector2.Distance(transform.position, currentPoint.position) < 0.5f)
+        if (Mathf.Abs(transform.position.x - currentPoint.position.x) < 0.5f)
         {
             if (currentPoint == pointRight)
             {
